@@ -1,0 +1,14 @@
+{
+  "name": "agentic-studio-sandbox",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@xterm/xterm": "6.0.0",
+    "node-pty": "1.1.0",
+    "playwright": "1.66.0",
+    "ws": "8.23.3"
+  }
+}
